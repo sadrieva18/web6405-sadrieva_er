@@ -1,0 +1,91 @@
+{
+  "archons": [
+    {
+      "id": "1",
+      "region": "Мондштадт",
+      "archon": "Барбатос",
+      "element": "Анемо",
+      "knownAs": "Венти"
+    },
+    {
+      "id": "2",
+      "region": "Ли Юэ",
+      "archon": "Моракс",
+      "element": "Гео",
+      "knownAs": "Чжун Ли"
+    },
+    {
+      "id": "3",
+      "region": "Инадзума",
+      "archon": "Баал",
+      "element": "Электро",
+      "knownAs": "Райдэн Эи"
+    },
+    {
+      "id": "4",
+      "region": "Сумеру",
+      "archon": "Буэр",
+      "element": "Дендро",
+      "knownAs": "Нахида"
+    },
+    {
+      "id": "5",
+      "region": "Фонтейн",
+      "archon": "Фокалорс",
+      "element": "Гидро",
+      "knownAs": "Фурина"
+    }
+  ],
+  "users": [
+    {
+      "username": "катя",
+      "password": "щокпрцщамрщц",
+      "agreement": true,
+      "createdAt": "2026-12-05T19:04:26.714Z",
+      "id": "C5ntnOM1SqI"
+    },
+    {
+      "username": "к5ка",
+      "password": "2342424",
+      "agreement": true,
+      "createdAt": "2026-12-05T19:16:12.391Z",
+      "id": "PmG6vw2Eztw"
+    },
+    {
+      "username": "qwdqd",
+      "password": "qwdcqcdqd",
+      "agreement": true,
+      "createdAt": "2026-12-05T19:21:03.023Z",
+      "id": "hBbQxpxCPo8"
+    },
+    {
+      "username": "asxascasascasc",
+      "password": "ascascasc",
+      "agreement": true,
+      "createdAt": "2026-12-05T19:22:05.050Z",
+      "id": "S-0ZMpw7zIM"
+    },
+    {
+      "username": "ascasc",
+      "password": "ascascasc",
+      "agreement": true,
+      "createdAt": "2026-12-05T19:22:15.906Z",
+      "id": "22JPbhSmn-I"
+    },
+    {
+      "username": "wefwefwewefdw",
+      "password": "wefwefwef",
+      "agreement": true,
+      "createdAt": "2026-12-05T19:24:35.330Z",
+      "id": "JSIkE9LMUOI"
+    },
+    {
+      "username": "sdvsdvssdvsd",
+      "password": "sdvsvdsd",
+      "agreement": true,
+      "createdAt": "2026-12-05T19:25:18.070Z",
+      "id": "l2v6jN19n6s"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

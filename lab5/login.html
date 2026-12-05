@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Вход - Genshin Impact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Вход в систему</h1>
+    </header>
+    <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="mondstadt.html">Мондштадт</a>
+        <a href="liyue.html">Ли Юэ</a>
+        <a href="inazuma.html">Инадзума</a>
+        <a href="archons.html">Архонты</a>
+        <a href="login.html">Вход</a>
+    </nav>
+
+    <main class="content">
+        <h2>Авторизация путешественника</h2>
+        
+        <form id="loginForm" class="form" novalidate>
+            <div class="form__group">
+                <label for="username" class="form__label">Имя путешественника:</label>
+                <input type="text" id="username" class="form__input" placeholder="От 3 символов (только буквы/цифры)">
+                <span class="form__error" id="usernameError"></span>
+            </div>
+            
+            <div class="form__group">
+                <label for="password" class="form__label">Секретный код (пароль):</label>
+                <input type="password" id="password" class="form__input" placeholder="Не менее 6 символов">
+                <span class="form__error" id="passwordError"></span>
+            </div>
+            
+            <div class="form__group form__group--checkbox">
+                <input type="checkbox" id="agreement" class="form__checkbox">
+                <label for="agreement" class="form__label">Согласен на обработку данных</label>
+            </div>
+            <span class="form__error" id="agreementError"></span>
+            
+            <button type="submit" class="form__btn" id="submitBtn">Войти</button>
+
+            <div id="formStatus" class="form__status"></div>
+        </form>
+    </main>
+
+    <footer id="footer">
+        <p>&copy; 2026, Садриева Е.Р.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
