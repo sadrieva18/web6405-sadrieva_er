@@ -7,7 +7,8 @@
     --color-header-bg: #3b2f5c;    
     --color-nav-bg: #5a4a85;        
     --color-white: #ffffff;        
-    --color-border: #c9bfa8;        
+    --color-border: #c9bfa8;
+    --color-grid-hover: #e6dfff;        
 }
 
 body {
@@ -196,7 +197,7 @@ th, td {
 }
 
 .archons-grid > div:hover {
-    background-color: #e6dfff; 
+    background-color: var(--color-grid-hover);
     cursor: default;
 }
 
